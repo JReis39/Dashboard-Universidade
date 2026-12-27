@@ -1,4 +1,4 @@
-#Dashboard de Gestão Universitária - Power BI
+# Dashboard de Gestão Universitária - Power BI
 
 📊 Painel interativo desenvolvido em Power BI para acompanhamento acadêmico e financeiro de uma universidade (base com dados fictícios), estruturado em múltiplas páginas:  Campus, Alunos, Financeiro e Geral.
 
@@ -14,5 +14,5 @@ Principais visões do relatório
 Modelo com a tabela FATO_BASE conectada às dimensões dim_alunos, dim_campus, dim_cursos, dim_diploma, dim_dps, dim_estagio, dim_exatas_humanas, dim_forma_pgto, dim_genero, dim_pcd, dim_situacao e dim_turno, além de tabelas dedicadas para medidas DAX (MEDIDAS, MEDIDAS ALUNOS e MEDIDAS GERAL).
 
 Arquivos no repositório
-- Arquivo .pbix do projeto
+- Arquivo.pbix do projeto
 - Prints das páginas do dashboard (Campus, Alunos, Financeiro, Geral) e da exibição do modelo
